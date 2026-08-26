@@ -14,7 +14,12 @@ class ProductsPage(driver: WebDriver) : BasePage(driver) {
     private val burgerMenuButton = By.id("react-burger-menu-btn")
     private val logoutLink = By.id("logout_sidebar_link")
 
-    fun isLoaded(): Boolean = isDisplayed(pageTitle) && text(pageTitle) == "Products"
+    fun isLoaded(): Boolean =
+        try {
+            visible(pageTitle).text == "Products"
+        } catch (e: Exception) {
+            false
+        }
 
     private fun addToCartLocator(productSlug: String) = By.id("add-to-cart-$productSlug")
     private fun removeFromCartLocator(productSlug: String) = By.id("remove-$productSlug")
