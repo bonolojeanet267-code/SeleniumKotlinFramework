@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="methods" name="Failed suite [SauceDemoSuite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="com.bonolo.saucedemo.listeners.ExtentTestListener"/>
+  </listeners>
+  <test thread-count="2" parallel="methods" name="LoginTests(failed)" verbose="0">
+    <classes>
+      <class name="com.bonolo.saucedemo.tests.LoginTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="lockedOutUserSeesError"/>
+          <include name="blankUsernameRejected"/>
+          <include name="setUp"/>
+          <include name="blankPasswordRejected"/>
+        </methods>
+      </class> <!-- com.bonolo.saucedemo.tests.LoginTest -->
+    </classes>
+  </test> <!-- LoginTests(failed) -->
+  <test thread-count="2" parallel="methods" name="CartTests(failed)" verbose="0">
+    <classes>
+      <class name="com.bonolo.saucedemo.tests.CartTest">
+        <methods>
+          <include name="addingMultipleProductsUpdatesBadge"/>
+          <include name="tearDown"/>
+          <include name="loginAsStandardUser"/>
+          <include name="setUp"/>
+          <include name="removingProductDecreasesBadge"/>
+        </methods>
+      </class> <!-- com.bonolo.saucedemo.tests.CartTest -->
+    </classes>
+  </test> <!-- CartTests(failed) -->
+  <test thread-count="2" parallel="methods" name="CheckoutTests(failed)" verbose="0">
+    <classes>
+      <class name="com.bonolo.saucedemo.tests.CheckoutTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="orderTotalMatchesItemTotalPlusTax"/>
+          <include name="checkoutBlockedWithoutRequiredFields"/>
+          <include name="completeCheckoutFlowSucceeds"/>
+          <include name="loginAndAddItem"/>
+        </methods>
+      </class> <!-- com.bonolo.saucedemo.tests.CheckoutTest -->
+    </classes>
+  </test> <!-- CheckoutTests(failed) -->
+</suite> <!-- Failed suite [SauceDemoSuite] -->

@@ -31,4 +31,6 @@ abstract class BaseTest {
     fun tearDown() {
         DriverFactory.quitDriver()
     }
+
+    fun currentDriverOrNull(): WebDriver? = if (::driver.isInitialized) driver else null
 }

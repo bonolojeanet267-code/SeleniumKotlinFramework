@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="19" passed="19" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-08-26T12:11:35 SAST" name="SauceDemoSuite" finished-at="2026-08-26T12:12:42 SAST" duration-ms="66921">
+    <groups>
+    </groups>
+    <test started-at="2026-08-26T12:11:35 SAST" name="LoginTests" finished-at="2026-08-26T12:11:57 SAST" duration-ms="21488">
+      <class name="com.bonolo.saucedemo.tests.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.bonolo.saucedemo.tests.LoginTest@6d763516]" started-at="2026-08-26T12:11:35 SAST" name="setUp" finished-at="2026-08-26T12:11:40 SAST" duration-ms="4112" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="blankPasswordRejected()[pri:0, instance:com.bonolo.saucedemo.tests.LoginTest@6d763516]" started-at="2026-08-26T12:11:40 SAST" name="blankPasswordRejected" description="Blank password is rejected" finished-at="2026-08-26T12:11:42 SAST" duration-ms="2216" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- blankPasswordRejected -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bonolo.saucedemo.tests.LoginTest@6d763516]" started-at="2026-08-26T12:11:42 SAST" name="tearDown" finished-at="2026-08-26T12:11:42 SAST" duration-ms="428" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.bonolo.saucedemo.tests.LoginTest@6d763516]" started-at="2026-08-26T12:11:42 SAST" name="setUp" finished-at="2026-08-26T12:11:44 SAST" duration-ms="2020" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="blankUsernameRejected()[pri:0, instance:com.bonolo.saucedemo.tests.LoginTest@6d763516]" started-at="2026-08-26T12:11:44 SAST" name="blankUsernameRejected" description="Blank username is rejected" finished-at="2026-08-26T12:11:45 SAST" duration-ms="1135" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- blankUsernameRejected -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bonolo.saucedemo.tests.LoginTest@6d763516]" started-at="2026-08-26T12:11:45 SAST" name="tearDown" finished-at="2026-08-26T12:11:46 SAST" duration-ms="349" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.bonolo.saucedemo.tests.LoginTest@6d763516]" started-at="2026-08-26T12:11:46 SAST" name="setUp" finished-at="2026-08-26T12:11:48 SAST" duration-ms="2762" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="invalidCredentialsRejected()[pri:0, instance:com.bonolo.saucedemo.tests.LoginTest@6d763516]" started-at="2026-08-26T12:11:48 SAST" name="invalidCredentialsRejected" description="Invalid credentials are rejected" finished-at="2026-08-26T12:11:49 SAST" duration-ms="433" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidCredentialsRejected -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bonolo.saucedemo.tests.LoginTest@6d763516]" started-at="2026-08-26T12:11:49 SAST" name="tearDown" finished-at="2026-08-26T12:11:49 SAST" duration-ms="307" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.bonolo.saucedemo.tests.LoginTest@6d763516]" started-at="2026-08-26T12:11:49 SAST" name="setUp" finished-at="2026-08-26T12:11:52 SAST" duration-ms="2744" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="lockedOutUserSeesError()[pri:0, instance:com.bonolo.saucedemo.tests.LoginTest@6d763516]" started-at="2026-08-26T12:11:52 SAST" name="lockedOutUserSeesError" description="Locked out user sees an error message" finished-at="2026-08-26T12:11:53 SAST" duration-ms="748" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lockedOutUserSeesError -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bonolo.saucedemo.tests.LoginTest@6d763516]" started-at="2026-08-26T12:11:53 SAST" name="tearDown" finished-at="2026-08-26T12:11:53 SAST" duration-ms="545" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.bonolo.saucedemo.tests.LoginTest@6d763516]" started-at="2026-08-26T12:11:53 SAST" name="setUp" finished-at="2026-08-26T12:11:56 SAST" duration-ms="2812" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="standardUserLoginSucceeds()[pri:0, instance:com.bonolo.saucedemo.tests.LoginTest@6d763516]" started-at="2026-08-26T12:11:56 SAST" name="standardUserLoginSucceeds" description="Standard user can log in successfully" finished-at="2026-08-26T12:11:56 SAST" duration-ms="458" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- standardUserLoginSucceeds -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bonolo.saucedemo.tests.LoginTest@6d763516]" started-at="2026-08-26T12:11:56 SAST" name="tearDown" finished-at="2026-08-26T12:11:57 SAST" duration-ms="349" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.bonolo.saucedemo.tests.LoginTest -->
+    </test> <!-- LoginTests -->
+    <test started-at="2026-08-26T12:11:57 SAST" name="CartTests" finished-at="2026-08-26T12:12:18 SAST" duration-ms="20469">
+      <class name="com.bonolo.saucedemo.tests.CartTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.bonolo.saucedemo.tests.CartTest@7c7a06ec]" started-at="2026-08-26T12:11:57 SAST" name="setUp" finished-at="2026-08-26T12:12:01 SAST" duration-ms="3586" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAsStandardUser()[pri:0, instance:com.bonolo.saucedemo.tests.CartTest@7c7a06ec]" started-at="2026-08-26T12:12:01 SAST" name="loginAsStandardUser" finished-at="2026-08-26T12:12:01 SAST" depends-on-methods="com.bonolo.saucedemo.tests.BaseTest.setUp" duration-ms="485" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAsStandardUser -->
+        <test-method signature="addingMultipleProductsUpdatesBadge()[pri:0, instance:com.bonolo.saucedemo.tests.CartTest@7c7a06ec]" started-at="2026-08-26T12:12:01 SAST" name="addingMultipleProductsUpdatesBadge" description="Adding multiple products updates the cart badge count" finished-at="2026-08-26T12:12:02 SAST" duration-ms="437" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addingMultipleProductsUpdatesBadge -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bonolo.saucedemo.tests.CartTest@7c7a06ec]" started-at="2026-08-26T12:12:02 SAST" name="tearDown" finished-at="2026-08-26T12:12:03 SAST" duration-ms="735" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.bonolo.saucedemo.tests.CartTest@7c7a06ec]" started-at="2026-08-26T12:12:03 SAST" name="setUp" finished-at="2026-08-26T12:12:05 SAST" duration-ms="2533" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAsStandardUser()[pri:0, instance:com.bonolo.saucedemo.tests.CartTest@7c7a06ec]" started-at="2026-08-26T12:12:05 SAST" name="loginAsStandardUser" finished-at="2026-08-26T12:12:06 SAST" depends-on-methods="com.bonolo.saucedemo.tests.BaseTest.setUp" duration-ms="443" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAsStandardUser -->
+        <test-method signature="addingProductUpdatesCartBadge()[pri:0, instance:com.bonolo.saucedemo.tests.CartTest@7c7a06ec]" started-at="2026-08-26T12:12:06 SAST" name="addingProductUpdatesCartBadge" description="Adding a product updates the cart badge count" finished-at="2026-08-26T12:12:06 SAST" duration-ms="184" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addingProductUpdatesCartBadge -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bonolo.saucedemo.tests.CartTest@7c7a06ec]" started-at="2026-08-26T12:12:06 SAST" name="tearDown" finished-at="2026-08-26T12:12:06 SAST" duration-ms="345" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.bonolo.saucedemo.tests.CartTest@7c7a06ec]" started-at="2026-08-26T12:12:06 SAST" name="setUp" finished-at="2026-08-26T12:12:08 SAST" duration-ms="2240" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAsStandardUser()[pri:0, instance:com.bonolo.saucedemo.tests.CartTest@7c7a06ec]" started-at="2026-08-26T12:12:08 SAST" name="loginAsStandardUser" finished-at="2026-08-26T12:12:09 SAST" depends-on-methods="com.bonolo.saucedemo.tests.BaseTest.setUp" duration-ms="404" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAsStandardUser -->
+        <test-method signature="cartPageShowsAddedItem()[pri:0, instance:com.bonolo.saucedemo.tests.CartTest@7c7a06ec]" started-at="2026-08-26T12:12:09 SAST" name="cartPageShowsAddedItem" description="Item added to cart appears in the cart page" finished-at="2026-08-26T12:12:09 SAST" duration-ms="505" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cartPageShowsAddedItem -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bonolo.saucedemo.tests.CartTest@7c7a06ec]" started-at="2026-08-26T12:12:09 SAST" name="tearDown" finished-at="2026-08-26T12:12:10 SAST" duration-ms="305" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.bonolo.saucedemo.tests.CartTest@7c7a06ec]" started-at="2026-08-26T12:12:10 SAST" name="setUp" finished-at="2026-08-26T12:12:11 SAST" duration-ms="1599" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAsStandardUser()[pri:0, instance:com.bonolo.saucedemo.tests.CartTest@7c7a06ec]" started-at="2026-08-26T12:12:11 SAST" name="loginAsStandardUser" finished-at="2026-08-26T12:12:12 SAST" depends-on-methods="com.bonolo.saucedemo.tests.BaseTest.setUp" duration-ms="1078" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAsStandardUser -->
+        <test-method signature="removingProductDecreasesBadge()[pri:0, instance:com.bonolo.saucedemo.tests.CartTest@7c7a06ec]" started-at="2026-08-26T12:12:12 SAST" name="removingProductDecreasesBadge" description="Removing a product from the products page decreases the badge count" finished-at="2026-08-26T12:12:17 SAST" duration-ms="5259" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- removingProductDecreasesBadge -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bonolo.saucedemo.tests.CartTest@7c7a06ec]" started-at="2026-08-26T12:12:17 SAST" name="tearDown" finished-at="2026-08-26T12:12:18 SAST" duration-ms="320" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.bonolo.saucedemo.tests.CartTest -->
+    </test> <!-- CartTests -->
+    <test started-at="2026-08-26T12:12:18 SAST" name="CheckoutTests" finished-at="2026-08-26T12:12:35 SAST" duration-ms="17436">
+      <class name="com.bonolo.saucedemo.tests.CheckoutTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.bonolo.saucedemo.tests.CheckoutTest@3b69e7d1]" started-at="2026-08-26T12:12:18 SAST" name="setUp" finished-at="2026-08-26T12:12:21 SAST" duration-ms="3086" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndAddItem()[pri:0, instance:com.bonolo.saucedemo.tests.CheckoutTest@3b69e7d1]" started-at="2026-08-26T12:12:21 SAST" name="loginAndAddItem" finished-at="2026-08-26T12:12:21 SAST" depends-on-methods="com.bonolo.saucedemo.tests.BaseTest.setUp" duration-ms="512" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndAddItem -->
+        <test-method signature="cancelCheckoutReturnsToProducts()[pri:0, instance:com.bonolo.saucedemo.tests.CheckoutTest@3b69e7d1]" started-at="2026-08-26T12:12:21 SAST" name="cancelCheckoutReturnsToProducts" description="Cancelling checkout overview returns to products page" finished-at="2026-08-26T12:12:22 SAST" duration-ms="817" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cancelCheckoutReturnsToProducts -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bonolo.saucedemo.tests.CheckoutTest@3b69e7d1]" started-at="2026-08-26T12:12:22 SAST" name="tearDown" finished-at="2026-08-26T12:12:24 SAST" duration-ms="1881" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.bonolo.saucedemo.tests.CheckoutTest@3b69e7d1]" started-at="2026-08-26T12:12:24 SAST" name="setUp" finished-at="2026-08-26T12:12:26 SAST" duration-ms="1502" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndAddItem()[pri:0, instance:com.bonolo.saucedemo.tests.CheckoutTest@3b69e7d1]" started-at="2026-08-26T12:12:26 SAST" name="loginAndAddItem" finished-at="2026-08-26T12:12:27 SAST" depends-on-methods="com.bonolo.saucedemo.tests.BaseTest.setUp" duration-ms="1180" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndAddItem -->
+        <test-method signature="checkoutBlockedWithoutRequiredFields()[pri:0, instance:com.bonolo.saucedemo.tests.CheckoutTest@3b69e7d1]" started-at="2026-08-26T12:12:27 SAST" name="checkoutBlockedWithoutRequiredFields" description="Checkout is blocked when required fields are missing" finished-at="2026-08-26T12:12:27 SAST" duration-ms="526" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutBlockedWithoutRequiredFields -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bonolo.saucedemo.tests.CheckoutTest@3b69e7d1]" started-at="2026-08-26T12:12:27 SAST" name="tearDown" finished-at="2026-08-26T12:12:28 SAST" duration-ms="310" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.bonolo.saucedemo.tests.CheckoutTest@3b69e7d1]" started-at="2026-08-26T12:12:28 SAST" name="setUp" finished-at="2026-08-26T12:12:30 SAST" duration-ms="2521" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndAddItem()[pri:0, instance:com.bonolo.saucedemo.tests.CheckoutTest@3b69e7d1]" started-at="2026-08-26T12:12:30 SAST" name="loginAndAddItem" finished-at="2026-08-26T12:12:31 SAST" depends-on-methods="com.bonolo.saucedemo.tests.BaseTest.setUp" duration-ms="478" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndAddItem -->
+        <test-method signature="completeCheckoutFlowSucceeds()[pri:0, instance:com.bonolo.saucedemo.tests.CheckoutTest@3b69e7d1]" started-at="2026-08-26T12:12:31 SAST" name="completeCheckoutFlowSucceeds" description="Full checkout flow completes successfully with valid info" finished-at="2026-08-26T12:12:31 SAST" duration-ms="639" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- completeCheckoutFlowSucceeds -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bonolo.saucedemo.tests.CheckoutTest@3b69e7d1]" started-at="2026-08-26T12:12:31 SAST" name="tearDown" finished-at="2026-08-26T12:12:32 SAST" duration-ms="322" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.bonolo.saucedemo.tests.CheckoutTest@3b69e7d1]" started-at="2026-08-26T12:12:32 SAST" name="setUp" finished-at="2026-08-26T12:12:34 SAST" duration-ms="2253" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndAddItem()[pri:0, instance:com.bonolo.saucedemo.tests.CheckoutTest@3b69e7d1]" started-at="2026-08-26T12:12:34 SAST" name="loginAndAddItem" finished-at="2026-08-26T12:12:34 SAST" depends-on-methods="com.bonolo.saucedemo.tests.BaseTest.setUp" duration-ms="550" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndAddItem -->
+        <test-method signature="orderTotalMatchesItemTotalPlusTax()[pri:0, instance:com.bonolo.saucedemo.tests.CheckoutTest@3b69e7d1]" started-at="2026-08-26T12:12:34 SAST" name="orderTotalMatchesItemTotalPlusTax" description="Order total equals item total plus tax" finished-at="2026-08-26T12:12:35 SAST" duration-ms="561" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- orderTotalMatchesItemTotalPlusTax -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bonolo.saucedemo.tests.CheckoutTest@3b69e7d1]" started-at="2026-08-26T12:12:35 SAST" name="tearDown" finished-at="2026-08-26T12:12:35 SAST" duration-ms="292" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.bonolo.saucedemo.tests.CheckoutTest -->
+    </test> <!-- CheckoutTests -->
+    <test started-at="2026-08-26T12:12:35 SAST" name="ApiTests" finished-at="2026-08-26T12:12:42 SAST" duration-ms="6907">
+      <class name="com.bonolo.saucedemo.api.PostApiTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.bonolo.saucedemo.api.PostApiTests@3fc2959f]" started-at="2026-08-26T12:12:35 SAST" name="setup" finished-at="2026-08-26T12:12:36 SAST" duration-ms="523" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="createPostSucceeds()[pri:0, instance:com.bonolo.saucedemo.api.PostApiTests@3fc2959f]" started-at="2026-08-26T12:12:36 SAST" name="createPostSucceeds" description="POST creates a new post and returns 201" finished-at="2026-08-26T12:12:39 SAST" duration-ms="3535" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createPostSucceeds -->
+        <test-method signature="deletePostSucceeds()[pri:0, instance:com.bonolo.saucedemo.api.PostApiTests@3fc2959f]" started-at="2026-08-26T12:12:39 SAST" name="deletePostSucceeds" description="DELETE removes a post and returns 200" finished-at="2026-08-26T12:12:40 SAST" duration-ms="629" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deletePostSucceeds -->
+        <test-method signature="getAllPostsSucceeds()[pri:0, instance:com.bonolo.saucedemo.api.PostApiTests@3fc2959f]" started-at="2026-08-26T12:12:40 SAST" name="getAllPostsSucceeds" description="GET all posts returns 200 and a non-empty list" finished-at="2026-08-26T12:12:40 SAST" duration-ms="186" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getAllPostsSucceeds -->
+        <test-method signature="getNonExistentPostReturns404()[pri:0, instance:com.bonolo.saucedemo.api.PostApiTests@3fc2959f]" started-at="2026-08-26T12:12:40 SAST" name="getNonExistentPostReturns404" description="GET non-existent post returns 404" finished-at="2026-08-26T12:12:41 SAST" duration-ms="997" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getNonExistentPostReturns404 -->
+        <test-method signature="getSinglePostReturnsExpectedFields()[pri:0, instance:com.bonolo.saucedemo.api.PostApiTests@3fc2959f]" started-at="2026-08-26T12:12:41 SAST" name="getSinglePostReturnsExpectedFields" description="GET single post returns correct fields" finished-at="2026-08-26T12:12:41 SAST" duration-ms="128" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getSinglePostReturnsExpectedFields -->
+        <test-method signature="updatePostSucceeds()[pri:0, instance:com.bonolo.saucedemo.api.PostApiTests@3fc2959f]" started-at="2026-08-26T12:12:41 SAST" name="updatePostSucceeds" description="PUT updates an existing post" finished-at="2026-08-26T12:12:42 SAST" duration-ms="902" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updatePostSucceeds -->
+      </class> <!-- com.bonolo.saucedemo.api.PostApiTests -->
+    </test> <!-- ApiTests -->
+  </suite> <!-- SauceDemoSuite -->
+</testng-results>
